@@ -3,7 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <!-- viewport-fit=cover lets the game use the whole screen; the game itself keeps clear of
+         the Dynamic Island, so the only margin left is on that side, and it's black. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover" />
+    <!-- Opened from the iPhone Home Screen, run full screen with no Safari bar. -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Ring It" />
+    <meta name="theme-color" content="#0d0d0f" />
     <title>Ring It</title>
     <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
     <style id="expo-reset">
@@ -11,6 +19,7 @@
       html,
       body {
         height: 100%;
+        background: #0d0d0f; /* black around the game, never white */
       }
       /* These styles disable body scrolling if you are using <ScrollView> */
       body {
@@ -26,10 +35,8 @@
   <link rel="icon" href="/ring-it/favicon.ico"/></head>
 
   <body>
-    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
-    <noscript> You need to enable JavaScript to run this app. </noscript>
-    <!-- The root element for your Expo app. -->
+    <noscript> You need to enable JavaScript to play Ring It. </noscript>
     <div id="root"></div>
-  <script src="/ring-it/_expo/static/js/web/index-abbcab1796e7483e61116e00a3827f6c.js" defer></script>
+  <script src="/ring-it/_expo/static/js/web/index-7931543f9d8d27099586103ed31946da.js" defer></script>
 </body>
 </html>
